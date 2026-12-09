@@ -18,6 +18,12 @@ const badgeVariants = cva(
         ghost:
           "hover:bg-muted hover:text-muted-foreground dark:hover:bg-muted/50",
         link: "text-primary underline-offset-4 hover:underline",
+        /* Semantic states. ClientsOS's StatusBadge maps its own tones, so these change nothing
+           there; AgencyOS passes them by name, which is the better API of the two. */
+        success: "bg-success text-success-foreground font-bold!",
+        warning: "bg-amber-500 text-white font-bold!",
+        info: "bg-blue-500 text-white font-bold!",
+        neutral: "bg-muted text-muted-foreground",
       },
     },
     defaultVariants: {
