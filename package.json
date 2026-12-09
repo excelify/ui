@@ -1,6 +1,6 @@
 {
   "name": "@excelify/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "The one UI template: base-nova shadcn components on base-ui primitives, Tailwind v4 tokens. Consumed by AgencyOS and ClientsOS; do not copy out of here.",
   "exports": {
